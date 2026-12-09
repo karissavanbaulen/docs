@@ -52,7 +52,7 @@ fly launch [flags]
 
 ```
       --attach                           Attach this new application to the current application
-      --auto-stop string                 Automatically suspend the app after a period of inactivity. Valid values are 'off', 'stop', and 'suspend' (default "stop")
+      --auto-stop string                 What to do with the app's Machines after a period of inactivity: 'off', 'stop', or 'suspend' (default "stop")
       --build-arg stringArray            Set of build time variables in the form of NAME=VALUE pairs. Can be specified multiple times.
       --build-context-warn-size string   Warn when the Docker build context is larger than this. Accepts a plain number (in MB) or a human-readable size (e.g. 512mb, 1gb). Set to 0 to disable. Also set with FLY_BUILD_CONTEXT_WARN_SIZE.
       --build-only                       Build but do not deploy
@@ -80,7 +80,7 @@ fly launch [flags]
       --copy-config                      Use the configuration file if present without prompting
       --db string[="true"]               Provision a Postgres database. Options: mpg (managed postgres), upg/legacy (unmanaged postgres), or true (default type)
       --deploy-retries string            Number of times to retry a deployment if it fails (default "auto")
-      --depot string[="true"]            Deploy using depot to build the image (default "auto")
+      --depot string[="true"]            Deploy using Depot to build the image ('auto', 'true', or 'false') (default "auto")
       --depot-scope string               The scope of the Depot builder's cache to use (org or app) (default "org")
       --detach                           Return immediately instead of monitoring deployment progress
       --dns-checks                       Perform DNS checks during deployment (default true)
@@ -130,7 +130,7 @@ fly launch [flags]
   -r, --region string                    The target region (see 'flyctl platform regions')
       --regions strings                  Deploy to machines only in these regions. Multiple regions can be specified with comma separated values or by providing the flag multiple times.
       --release-command-timeout string   Time duration to wait for a release command finish running, or 'none' to disable. (default "5m0s")
-      --remote-only                      Perform builds on a remote builder instance instead of using the local docker daemon. This is the default. Use --local-only to build locally.
+      --remote-only                      Perform builds on a remote builder instance instead of using the local docker daemon. Use --local-only to build locally.
       --secret stringArray               Set of secrets in the form of NAME=VALUE pairs. Can be specified multiple times.
   -s, --signal string                    Signal to stop the machine with for bluegreen strategy (default: SIGINT)
       --smoke-checks                     Perform smoke checks during deployment (default true)

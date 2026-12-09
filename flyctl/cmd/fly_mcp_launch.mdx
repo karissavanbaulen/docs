@@ -29,7 +29,7 @@ fly mcp launch command [flags]
 ## Options
 
 ```
-      --auto-stop string            Automatically suspend the app after a period of inactivity. Valid values are 'off', 'stop', and 'suspend' (default "suspend")
+      --auto-stop string            What to do with the app's Machines after a period of inactivity: 'off', 'stop', or 'suspend' (default "suspend")
       --bearer-token                Use bearer token for authentication (default true)
       --claude                      Add MCP server to the Claude client configuration
       --config stringArray          Path to the MCP client configuration file (can be specified multiple times)
@@ -46,7 +46,7 @@ fly mcp launch command [flags]
       --neovim                      Add MCP server to the Neovim client configuration
       --org string                  The organization that will own the app
       --password string             Password to authenticate with
-  -r, --region string               The target region. By default, the new volume will be created in the source volume's region.
+  -r, --region string               The region to deploy the MCP server to (see 'fly platform regions')
       --secret stringArray          Set of secrets in the form of NAME=VALUE pairs. Can be specified multiple times.
       --server string               Name to use for the MCP server in the MCP client configuration
       --setup strings               Additional setup commands to run before launching the MCP server
